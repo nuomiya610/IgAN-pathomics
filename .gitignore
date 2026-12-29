@@ -1,0 +1,9 @@
+# Closed by default. Add only explicitly reviewed source files.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/demo.py
+!/nested.py
+!/models.py
+!/metrics.py
